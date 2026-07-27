@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest package="com.example.offlinemesh" xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <!-- For Android 12+ BLUETOOTH permissions:
+         <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+         <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    -->
+    <application
+        android:allowBackup="true"
+        android:label="OfflineMesh">
+        <service android:name=".MeshService"
+            android:foregroundServiceType="location|connectedDevice"
+            android:exported="false"/>
+    </application>
+</manifest>
